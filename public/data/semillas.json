@@ -1,5 +1,47 @@
 [
   {
+    "id": "guardianas-semillas-mitontic",
+    "titulo": "Las guardianas tsotsiles que guardan el maíz en una casa de barro",
+    "resumen": "En Mitontic, en los Altos de Chiapas, un grupo de mujeres tsotsiles cuida el maíz nativo de la milpa. Levantaron una casa de lodo que funciona como banco comunitario de semillas.",
+    "desarrollo": "El grupo nació en 2019, cuando Slow Food abrió en Mitontic el Baluarte Sistema Milpa de Chiapas con talleres para conservar semilla nativa; entre 2020 y 2022 se formaron y tejieron redes con otros grupos. Son unas 33 productoras y coordinan el banco Anita López Hernández y Andrea López López. Combinan saberes de sus abuelas con técnicas agroecológicas y producen sin agroquímicos. Un estudio académico publicado en noviembre de 2026 destaca que hoy ellas participan de las decisiones. Enfrentan el cambio climático y el avance de semillas mejoradas y transgénicas.",
+    "emerge": "La semilla vuelve a ser un bien común cuidado por las mujeres, y con ella la memoria y la autonomía del pueblo.",
+    "lugar": "Mitontic, Altos de Chiapas, México",
+    "fuente": "Alerta Chiapas",
+    "url": "https://alertachiapas.com/2026/11/24/mitontic-guardianas-semillas-maiz-nativo-casa-de-lodo/",
+    "fecha_pub": "2026-11-24",
+    "capturada": "2026-11-29",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "alma-de-barro-peruzzotti",
+    "titulo": "Alma de Barro: el barrio que se cuenta en escena y levanta su teatro",
+    "resumen": "En Peruzzotti, Pilar, el grupo de teatro comunitario Alma de Barro nació en la Biblioteca Palabras del Alma. Vecinos y vecinas arman obras con sus propias historias y construyen una sala de adobe.",
+    "desarrollo": "La biblioteca arrancó en 2008 como un carrito de libros guardado en la casa de una vecina y desde 2016 tiene sede propia hecha por la comunidad, con más de 7.000 libros y más de 20 talleres. Ahí ensaya Alma de Barro los sábados, dirigido por Alicia Bureau. Su obra Nacidas del Barro, estrenada en 2023, salió de una ronda de charla con mujeres del barrio. En octubre de 2026 abrió el primer Festival de Teatro Comunitario de Pilar, con cinco funciones gratis y llenas. Ya levantaron un primer cuarto de adobe de 4 por 4 metros y sueñan con una sala con escenario.",
+    "emerge": "El barrio deja de ser escenario de carencias y se vuelve autor de su propia historia, hecha de barro y de voces.",
+    "lugar": "Peruzzotti, Pilar, Buenos Aires, Argentina",
+    "fuente": "Pilar de Todos",
+    "url": "https://pilardetodos.com.ar/secciones/noticias/cultura/alma-de-barro-el-teatro-comunitario-que-nacio-en-la-biblioteca-palabras-del-alma",
+    "fecha_pub": "2026-10-30",
+    "capturada": "2026-11-29",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "entrelazos-crianza-luduena",
+    "titulo": "Entrelazos: madres de Ludueña que crían en ronda",
+    "resumen": "En el barrio Ludueña, Rosario, madres y personas que cuidan a niñas y niños se juntan una vez por mes en el espacio Entrelazos. Comparten dudas y experiencias sobre la crianza sin que nadie dé clases.",
+    "desarrollo": "Arrancó a principios de 2026 en el Centro Cuidar Ludueña, impulsado por un grupo de madres junto con las docentes del lugar, a partir de una necesidad que el equipo venía viendo en las familias. Se reúnen el último viernes de cada mes y cada encuentro toma un tema distinto. La coordinadora, Betsabé Mubilla, aclara que no es un taller: es un espacio de reflexión y construcción colectiva. Las participantes cuentan que salen aliviadas y que lo sienten propio. Por ahora no se sumó ningún varón.",
+    "emerge": "Criar deja de ser una carga solitaria y vuelve a ser una tarea compartida entre vecinas.",
+    "lugar": "Ludueña, Rosario, Santa Fe, Argentina",
+    "fuente": "El Ciudadano",
+    "url": "https://elciudadanoweb.com/vecinas-y-vecinos-de-luduena-se-encuentran-a-reflexionar-y-compartir-experiencias-en-torno-a-la-crianza/",
+    "fecha_pub": "2026-11-10",
+    "capturada": "2026-11-29",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "urban-gleaners-portland",
     "titulo": "Portland cocina lo que iba a la basura y lo reparte en el barrio",
     "resumen": "Urban Gleaners, una organización de Portland (Oregón), rescata excedentes de granjas, mercados y patios antes de que se tiren. Cocineros y voluntarios los convierten en comidas y los llevan a despensas en parques, escuelas y centros comunitarios.",
