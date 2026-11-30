@@ -1,5 +1,33 @@
 [
   {
+    "id": "vecinxs-pontevedra",
+    "titulo": "Veciñxs: que nadie sea un desconocido en Pontevedra",
+    "resumen": "Jorge Aguado y Agata Stajer, del colectivo Co.Wonders, arman encuentros en Pontevedra para que vecinos de toda la vida y recién llegados se conozcan. Cada cita junta a unas 40 personas en espacios culturales alternativos de la ciudad.",
+    "desarrollo": "La idea surgió cuando los dos se mudaron a Pontevedra y se preguntaron cómo hacer que se cruzaran los vecinos de siempre con estudiantes y migrantes que acaban de llegar. Ya hicieron cuatro sesiones de dos horas y media: serigrafía y pintura en la Asociación Kentada, una ruta por los rincones preferidos de los locales, cocina compartida y música con dos vecinos. Cada encuentro rinde homenaje a una mujer poco reconocida de la ciudad. Un grupo de WhatsApp mantiene el vínculo entre citas. La única queja: que las sesiones se hacen cortas; ahora piensan cómo seguir.",
+    "emerge": "Una ciudad donde llegar no significa quedarse solo, porque la vecindad se teje a propósito.",
+    "lugar": "Pontevedra, Galicia, España",
+    "fuente": "Diario de Pontevedra",
+    "url": "https://www.diariodepontevedra.es/articulo/pontevedra/vecinxs-busca-que-desconocidos-pontevedra-conviertan-vecinos/202611040500001475305.html",
+    "fecha_pub": "2026-11-04",
+    "capturada": "2026-11-30",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "red-bicopoi-barranquilla",
+    "titulo": "Bibliotecas de barrio de Barranquilla se juntan para no cerrar",
+    "resumen": "Bibliotecas comunitarias, populares e itinerantes de Barranquilla y el Atlántico se reunieron por primera vez en la biblioteca Miguel Espinosa Rangel, del barrio La Pradera. Sostenidas por voluntarios, decidieron armar una red propia.",
+    "desarrollo": "El encuentro fue el 24 de septiembre de 2026 y reunió a Biblopaz, Oasis, Salgar, Malambo, la itinerante La sombra del matarratón y otras, junto a escritores, artistas y medios comunitarios. Varias bibliotecas cerraron por falta de presupuesto municipal y las que siguen abiertas se sostienen con gente que dona su tiempo. Ahí acordaron crear la Red BICOPOI del Atlántico, un banco de lo que cada una tiene y otro de lo que necesita, y unirse para armar los estantes de Oasis. En Colombia hay 191 de estas bibliotecas, 28 en el Caribe, usadas sobre todo por chicos.",
+    "emerge": "La lectura como bien común que los barrios sostienen entre ellos cuando el Estado se retira.",
+    "lugar": "Barranquilla, Atlántico, Colombia",
+    "fuente": "Vokaribe Radio",
+    "url": "https://www.vokaribe.net/2026/09/28/bicopoi/",
+    "fecha_pub": "2026-09-28",
+    "capturada": "2026-11-30",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "guardianas-semillas-mitontic",
     "titulo": "Las guardianas tsotsiles que guardan el maíz en una casa de barro",
     "resumen": "En Mitontic, en los Altos de Chiapas, un grupo de mujeres tsotsiles cuida el maíz nativo de la milpa. Levantaron una casa de lodo que funciona como banco comunitario de semillas.",
