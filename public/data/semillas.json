@@ -1,5 +1,48 @@
 [
   {
+    "id": "quinta-del-campito-la-plata",
+    "titulo": "De basural a plaza: La quinta del Campito en Altos de San Lorenzo",
+    "resumen": "En La Plata, vecinas y vecinos de Altos de San Lorenzo convirtieron un basural junto al arroyo Maldonado en una plaza arbolada. Chicos de 3 a 17 años plantan, pintan murales y cuidan el lugar.",
+    "desarrollo": "Arrancó hace unos tres años como huerta comunitaria en un terreno de 77 y 21, que el barrio fue limpiando de a poco. Cuando el Municipio dijo que la huerta no podía quedar en espacio público, el grupo giró hacia la forestación con árboles donados, programas provinciales y jornadas con escuelas. Ya hay 62 árboles y estaban por sumar otros 30. Con fondos de un programa provincial de niñez arreglaron juegos y compraron herramientas, y artistas locales pintan murales; uno en cerámica contará la historia del barrio, incluidos vecinos desaparecidos en la dictadura.",
+    "emerge": "Un barrio que transforma su basura en bosque y escribe su propia memoria con las manos de sus chicos.",
+    "lugar": "Altos de San Lorenzo, La Plata, Buenos Aires, Argentina",
+    "fuente": "El Día",
+    "url": "https://www.eldia.com/la-ciudad/de-basural-a-plaza-por-impulso-de-los-vecinos-la-ciudad_1779602949",
+    "fecha_pub": "2026-05-24",
+    "capturada": "2026-12-02",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "potluck-broad-brook-guilford",
+    "titulo": "La cena compartida de Guilford: nadie come solo el primer lunes",
+    "resumen": "En Guilford, Vermont, el centro comunitario Broad Brook abre cada primer lunes del mes una cena a la canasta para todo el pueblo. Se comparte comida, se recuerda a los seres queridos y se termina con abrazos.",
+    "desarrollo": "Cualquiera puede ir, lleve o no un plato. Durante una hora la gente se sirve y conversa; después, quienes coordinan invitan a contar historias de personas o animales queridos cuyas fotos se dejaron en un altar comunitario, como en la edición inspirada en el Día de Muertos. A esa noche fueron unas 55 personas. La nota la ubica frente a la soledad, que en Estados Unidos ya se trata como problema de salud pública, y la vincula con la cena mensual que Thetford sostiene hace sesenta años.",
+    "emerge": "La mesa compartida y el duelo hecho en común como antídoto vecinal contra la soledad.",
+    "lugar": "Guilford, Vermont, Estados Unidos",
+    "fuente": "Resilience.org",
+    "url": "https://www.resilience.org/stories/2026-09-30/our-town-our-table-the-community-building-power-of-a-shared-meal/",
+    "idioma": "en",
+    "fecha_pub": "2026-09-30",
+    "capturada": "2026-12-02",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "plaza-acosta-nu-asuncion",
+    "titulo": "Plaza Acosta Ñu: Virgen del Huerto vuelve a encontrarse",
+    "resumen": "En el barrio Virgen del Huerto de Asunción, una comisión vecinal retomó la recuperación de la plaza Acosta Ñu tras años de abandono. Hoy familias, chicos y jóvenes vuelven a usarla para jugar y hacer deporte.",
+    "desarrollo": "El movimiento nació hace 18 años, pero el mantenimiento se cayó y la inseguridad alejó a la gente. Hace unos tres meses, inspirados por la plaza vecina Herminio Giménez, pioneros y vecinos nuevos se reorganizaron bajo la presidencia de Sandra dos Santos. El barrio dona y consigue insumos, la municipalidad pone la mano de obra y suman apoyo en seguridad. Con nueva luz y pintura, un espacio vacío se volvió cancha de vóley. Reconocen jornadas largas, discusiones internas y resistencia al cambio.",
+    "emerge": "La plaza como bien común que un barrio sostiene con su propio tiempo y vuelve a poblar.",
+    "lugar": "Barrio Virgen del Huerto, Asunción, Paraguay",
+    "fuente": "La Tribuna",
+    "url": "https://www.latribuna.com.py/lifestyle/la-tribuna-que-cambia-el-juego/2026/09/29/renace-la-plaza-acosta-nu-mediante-el-trabajo-unido-de-los-vecinos/",
+    "fecha_pub": "2026-09-29",
+    "capturada": "2026-12-02",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "vecinxs-pontevedra",
     "titulo": "Veciñxs: que nadie sea un desconocido en Pontevedra",
     "resumen": "Jorge Aguado y Agata Stajer, del colectivo Co.Wonders, arman encuentros en Pontevedra para que vecinos de toda la vida y recién llegados se conozcan. Cada cita junta a unas 40 personas en espacios culturales alternativos de la ciudad.",
