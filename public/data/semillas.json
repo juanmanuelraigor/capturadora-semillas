@@ -1,5 +1,47 @@
 [
   {
+    "id": "txafkintu-mujeres-rurales-araucania",
+    "titulo": "Txafkintu: cien mujeres rurales que comparten semillas en el Ñielol",
+    "resumen": "En Temuco, la Mesa Regional de Mujeres Rurales de La Araucanía reunió a cien campesinas, autoridades mapuche y mayores para intercambiar semillas, plantas y saberes. La consigna: la semilla no se vende, se comparte y se cuida.",
+    "desarrollo": "El encuentro se hizo en el Monumento Natural Cerro Ñielol y empezó con un llellipun, una rogativa mapuche, en el sitio ceremonial de los chemamüll. Después circularon semillas, flores nativas, plantas comestibles y medicinales, productos de la tierra y conocimientos de agricultura campesina. Lo organizó la Mesa Regional, que preside Luz Huenchulaf, y participaron mujeres de distintos territorios, entre ellas del Lof Ulises Manquepan Nahuelpan de Villarrica. Fue el primer paso de un convenio con el Gobierno Regional por 219,5 millones de pesos, vía INDAP, para que las propias mujeres administren sus recursos en 2027 y 2028.",
+    "emerge": "Una red de mujeres que hace de la semilla un bien común y del intercambio un rito que une tierra, memoria y autonomía.",
+    "lugar": "Temuco, La Araucanía, Chile",
+    "fuente": "Araucanía Noticias",
+    "url": "https://araucanianoticias.cl/2026/mujeres-rurales-de-la-araucania-protagonizan-el-gran-txafkintu-regional-para-preservar-semillas-y-tradiciones/1130320233",
+    "fecha_pub": "2026-11-30",
+    "capturada": "2026-12-03",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "cooperativa-felipe-varela-cordoba",
+    "titulo": "Cooperativa Felipe Varela: de basural a barrio para 580 familias",
+    "resumen": "En el sur de la ciudad de Córdoba, la Cooperativa de Trabajo Felipe Varela transformó un terreno abandonado y usado como basural en un barrio con servicios. Lo construyen sus propias familias, organizadas en cuadrillas de oficio.",
+    "desarrollo": "Empezó en 2009 y 2010 con trabajo comunitario en barrios vulnerables: cuidado de chicos, educación popular y comida. Al sumarse las familias, la vivienda apareció como la necesidad central, y los vecinos se organizaron para reclamar por un predio abandonado que era basural y foco de inseguridad. Tras años de gestiones, hoy unas 580 familias viven en más de 21 hectáreas a nombre de la cooperativa, con todos los servicios. Trabajan en cuadrillas de albañilería, herrería y carpintería, y muchos aprendieron el oficio ahí; también levantaron un polideportivo y sostienen actividades educativas, culturales y un centro de formación tecnológica.",
+    "emerge": "Un barrio que se construye a sí mismo, donde el techo, el trabajo y el aprendizaje se ganan en común.",
+    "lugar": "Zona sur, Córdoba, Argentina",
+    "fuente": "El Portal de las Cooperativas",
+    "url": "https://cooperativas.com.ar/recuperaron-un-basural-para-edificar-viviendas/",
+    "fecha_pub": "2026-03-25",
+    "capturada": "2026-12-03",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "huerto-villa-las-araucarias-atacama",
+    "titulo": "Un rincón abandonado se vuelve huerto vecinal en Atacama",
+    "resumen": "Las juntas de vecinos La Arboleda-Pradera y Las Araucarias, en Atacama, están convirtiendo un espacio público abandonado en un huerto comunitario. Aprenden juntos a compostar, sembrar y comer mejor.",
+    "desarrollo": "La iniciativa nació de las propias juntas de vecinos y cuenta con financiamiento del Gobierno Regional de Atacama. Antes de tocar la tierra, el agrónomo Luis Contreras propuso conversar con los vecinos para acordar decisiones, lugares, tareas y fortalezas de cada uno. El primer taller fue de compostaje: los residuos orgánicos de las familias van a alimentar de a poco un sistema de compost comunitario. Siguen talleres de huerta urbana, almácigos, brotes, nutrición e higiene de alimentos, y el mantenimiento del espacio quedará en manos de las organizaciones del barrio. Roxana Flores, de la junta, dice que el objetivo es cambiarle la cara a ese rincón olvidado.",
+    "emerge": "Vecinos que convierten el abandono en un lugar de encuentro donde la basura vuelve a ser suelo y alimento.",
+    "lugar": "Villa Las Araucarias, Atacama, Chile",
+    "fuente": "Radio Maray",
+    "url": "https://www.maray.cl/atacama/02/12/2026/vecinos-recuperan-espacio-abandonado-con-proyecto-de-huerto-comunitario-sustentable/",
+    "fecha_pub": "2026-12-02",
+    "capturada": "2026-12-03",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "quinta-del-campito-la-plata",
     "titulo": "De basural a plaza: La quinta del Campito en Altos de San Lorenzo",
     "resumen": "En La Plata, vecinas y vecinos de Altos de San Lorenzo convirtieron un basural junto al arroyo Maldonado en una plaza arbolada. Chicos de 3 a 17 años plantan, pintan murales y cuidan el lugar.",
