@@ -1,5 +1,48 @@
 [
   {
+    "id": "urquiza-se-organiza-parque-casal",
+    "titulo": "Urquiza se Organiza: la merienda vecinal del Parque Casal",
+    "resumen": "Un grupo de vecinos, casi todos jóvenes, de Villa Urquiza (Buenos Aires) arma meriendas en el Parque Casal para personas en situación de calle. Además acompaña trámites, junta ropa y da clases de música a chicos.",
+    "desarrollo": "Arrancó hace unos tres años como una convocatoria a vecinos para dar una mano a quienes la estaban pasando mal. Hoy sirven merienda los lunes y viernes, que para algunos es la única comida del día, y pasaron de 20 o 30 personas a entre 80 y 100. Se sostiene con alimentos que donan vecinos y comercios del barrio: no aceptan plata. Un profesor de música lleva un piano eléctrico y les enseña a los chicos dos veces por semana. Denuncian hostigamiento de policías e inspectores, y se sumaron a la Noche de las Ollas junto a más de 25 organizaciones.",
+    "emerge": "Un barrio de clase media que deja de mirar para otro lado y hace de la plaza una mesa compartida con quienes viven en la calle.",
+    "lugar": "Villa Urquiza, Buenos Aires, Argentina",
+    "fuente": "IPS Noticias",
+    "url": "https://ipsnoticias.net/2026/12/ollas-populares-cara-solidaria-ante-la-crisis-social-argentina/",
+    "fecha_pub": "2026-12-02",
+    "capturada": "2026-12-04",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "cancion-esperanza-hospicio-penarth",
+    "titulo": "La canción que compusieron pacientes de un hospicio en Gales",
+    "resumen": "En el hospicio Marie Curie de Penarth (Gales), personas con enfermedades terminales y sus familias escribieron juntas una canción de esperanza. La estrenó un coro de pacientes, familiares, cantantes y un coro masculino local.",
+    "desarrollo": "Fue un taller de seis semanas de poesía y composición, impulsado por Music in Hospices, que Joe Cavalli-Price fundó en 2024 después de que su madre pasara por cuidados paliativos. Los participantes trabajaron la enfermedad, la pérdida, el amor y la esperanza, y de ahí salió \"The Sun Will Rise Again\". Pat Mellor, que cuida a su marido Ray, con quien se encontró de grande tras enviudar ambos, aportó un poema sobre un amanecer inesperado. El estreno sumó al coro masculino de Cardiff Arms Park. Desde el hospicio cuentan que las sesiones les dieron a los pacientes nuevos recuerdos hermosos.",
+    "emerge": "Un final de vida que sigue siendo creativo y compartido, donde la muerte cercana no apaga la capacidad de hacer belleza juntos.",
+    "lugar": "Penarth, Gales, Reino Unido",
+    "fuente": "Positive News",
+    "url": "https://www.positive.news/lifestyle/arts/song-of-hope-written-by-people-touched-by-terminal-illness-gets-its-debut/",
+    "idioma": "en",
+    "fecha_pub": "2026-11-23",
+    "capturada": "2026-12-04",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "agims-ruk-ux-ixoqi-san-juan-sacatepequez",
+    "titulo": "Ruk'u'x Ixoq'i': el banco de semillas de las mujeres sanjuaneras",
+    "resumen": "Las mujeres mayas de la Asociación Grupo Integral de Mujeres Sanjuaneras (AGIMS), en San Juan Sacatepéquez, Guatemala, cultivan huertos familiares agroecológicos. Guardan más de sesenta variedades de semillas nativas en un banco comunitario.",
+    "desarrollo": "El banco se llama Ruk'u'x Ixoq'i', que según Esperanza Tubac quiere decir \"el corazón de las mujeres\", y guarda maíz amarillo, blanco, rojo y negro, entre otras más de sesenta variedades. En sus huertos usan técnicas ancestrales y abono orgánico sin químicos, aprendidas junto a organizaciones de la red REDSAG. Después de un intercambio nacional sobre cómo resguardar semillas, armaron su propia iniciativa para proteger sus cultivos. A fines de noviembre compartieron su experiencia en el 22° Encuentro Nacional de Agroecología en El Tejar, Chimaltenango, donde rechazaron la llamada ley Monsanto.",
+    "emerge": "Mujeres que convierten la semilla guardada en memoria viva y autonomía alimentaria de su pueblo.",
+    "lugar": "San Juan Sacatepéquez, Guatemala",
+    "fuente": "Prensa Comunitaria",
+    "url": "https://prensacomunitaria.org/2026/11/productores-y-defensores-del-territorio-promueven-la-agroecologia-frente-a-leyes-monsanto/",
+    "fecha_pub": "2026-11-27",
+    "capturada": "2026-12-04",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
     "id": "txafkintu-mujeres-rurales-araucania",
     "titulo": "Txafkintu: cien mujeres rurales que comparten semillas en el Ñielol",
     "resumen": "En Temuco, la Mesa Regional de Mujeres Rurales de La Araucanía reunió a cien campesinas, autoridades mapuche y mayores para intercambiar semillas, plantas y saberes. La consigna: la semilla no se vende, se comparte y se cuida.",
