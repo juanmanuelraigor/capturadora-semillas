@@ -1,5 +1,48 @@
 [
   {
+    "id": "oro-house-three-points",
+    "titulo": "ORO House: una familia que siembra la memoria de sus abuelos",
+    "resumen": "Ernesto y Adia Olguin, con sus dos hijos, sostienen ORO House en Tucson: cultivan plantas de México, Nigeria y el desierto de Sonora y guardan su semilla. En Three Points, donde el súper más cercano queda a unos 30 km, abrieron un puesto de verdura en el campo.",
+    "desarrollo": "Empezaron en 2017 con huertas en el fondo de casas alquiladas, que tenían que desarmar en cada mudanza, mientras investigaban las comidas de sus ancestros afroamericanos y mexicanos. Hoy trabajan casi cuatro acres de un campo público compartido y guardan semilla en Las Milpitas, una granja comunitaria junto al río Santa Cruz, para que las plantas se adapten al clima local. Con el invierno más caluroso en 132 años, adelantaron la siembra de marzo a fines de enero. Desde mayo venden los fines de semana en un viejo Airstream junto a otros productores del pueblo, y dan talleres de tortillas, tamales y cosecha de rosa de Jamaica.",
+    "emerge": "La comida vuelve a ser herencia y vínculo: semillas de varias diásporas que aprenden a vivir en un desierto que se calienta, cuidadas por una familia entera.",
+    "lugar": "Three Points y Tucson, Arizona, Estados Unidos",
+    "fuente": "AZ Luminaria",
+    "url": "https://azluminaria.org/2026/12/01/from-gardens-to-neighbors-tables-how-one-family-is-cultivating-community-resilience/",
+    "idioma": "en",
+    "fecha_pub": "2026-12-01",
+    "capturada": "2026-12-05",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "mural-biblioteca-cachilo-rosario",
+    "titulo": "Una pared de 21 metros que pintaron los chicos de la Cachilo",
+    "resumen": "Chicos y abuelos de la Biblioteca Popular Cachilo, en el oeste de Rosario, llenaron una pared de esquina con sus dibujos, juegos y memorias. El muralista Ariel Gabiniz los acompañó a pasar los dibujos a gran escala, a mano alzada.",
+    "desarrollo": "Durante meses, en los talleres de lectura de la biblioteca, se juntaron historias de los abuelos, canciones, juegos compartidos y libros que la dictadura prohibió. Los dibujos de los chicos se pintaron sin proyector, buscando que no perdieran su espíritu al agrandarse. En el mural rebautizaron doce calles con nombres de autores infantiles y escritores perseguidos, y conservaron un pañuelo de Madres que ya estaba en la pared, a 50 años del golpe. En la inauguración, los chicos descubrieron sus nombres en un cartel blanco revelado con cúrcuma.",
+    "emerge": "Un barrio que se cuenta a sí mismo a través de sus chicos y sus abuelos, y convierte una pared gris en memoria viva y pregunta abierta.",
+    "lugar": "Barrio Cachilo, oeste de Rosario, Santa Fe, Argentina",
+    "fuente": "Aire Libre (FM 91.3)",
+    "url": "https://airelibre.org.ar/2026/07/17/donde-una-pared-se-convirtio-en-barrio/",
+    "fecha_pub": "2026-07-17",
+    "capturada": "2026-12-05",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "somos-mayas-abuelos-sanahcat",
+    "titulo": "Niñas y niños mayas que aprenden su lengua con los abuelos",
+    "resumen": "En Sanahcat y Polabán, Yucatán, la organización maya U Yich Lu'um reúne a 20 familias para que chicos y abuelos compartan lengua, historia y cocina. Lo llaman escuela para la vida: se aprende jugando, cocinando y escuchando.",
+    "desarrollo": "La propuesta Somos Mayas con las abuelas y abuelos se apoya en Kambal Kuxtal, una pedagogía de aprender en la vida que vienen armando hace casi diez años. Participan más de cien personas: en Sanahcat, 17 familias con siete abuelos y 35 chicos; en Polabán, tres familias. Hay juegos, trabalenguas, teatro, campamentos y cocina tradicional, y también se revisan las formas de crianza para cuidar sin violencia según acuerdos comunitarios. Pesan el racismo y la escuela que castigó a los padres por hablar maya: en Sanahcat muchos menores de 30 ya no la hablan.",
+    "emerge": "La lengua vuelve a pasar de boca en boca entre generaciones, y la memoria de los abuelos se vuelve escuela compartida.",
+    "lugar": "Sanahcat y Polabán, Yucatán, México",
+    "fuente": "FILAC",
+    "url": "https://filac.org/ninez-maya-recupera-su-lengua-e-identidad-a-traves-de-sus-abuelas-y-abuelos-en-sanahcat-y-polaban/",
+    "fecha_pub": "2026-01-20",
+    "capturada": "2026-12-05",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "urquiza-se-organiza-parque-casal",
     "titulo": "Urquiza se Organiza: la merienda vecinal del Parque Casal",
     "resumen": "Un grupo de vecinos, casi todos jóvenes, de Villa Urquiza (Buenos Aires) arma meriendas en el Parque Casal para personas en situación de calle. Además acompaña trámites, junta ropa y da clases de música a chicos.",
