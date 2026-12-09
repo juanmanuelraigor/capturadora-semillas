@@ -1,5 +1,48 @@
 [
   {
+    "id": "papas-andinas-poscaya",
+    "titulo": "Chicos kollas de Poscaya rescatan 74 nombres de papas andinas",
+    "resumen": "En la escuela rural Inti Raymi de Poscaya, en los cerros de Salta, 17 alumnos de quinto y sexto grado entrevistaron a sus mayores para reconstruir la memoria de las papas andinas de su comunidad kolla.",
+    "desarrollo": "Todo arrancó con una pregunta de los chicos sobre las variedades de papa que se cultivan en su paraje, a más de 500 km de la capital salteña. Para responderla salieron a conversar con productores, familiares y personas mayores que conocen las prácticas de cultivo. Así juntaron 74 nombres tradicionales y 60 ejemplares para observar y comparar, aunque aclaran que no todo nombre es una variedad distinta. El proyecto, acompañado por Educación Intercultural Bilingüe, se llamó \"Semillas de identidad\" y ganó dos distinciones en la Feria Nacional de Ciencias 2026.",
+    "emerge": "Una escuela que aprende de sus abuelos y convierte el saber campesino heredado en conocimiento vivo para las nuevas generaciones.",
+    "lugar": "Poscaya, Santa Victoria Oeste, Salta, Argentina",
+    "fuente": "El Tribuno",
+    "url": "https://www.eltribuno.com/vida-y-tendencia/2026-12-7-12-6-0-de-los-cerros-de-poscaya-al-pais-los-saberes-de-los-abuelos-se-hicieron-ciencia-y-ganaron-dos-premios-nacionales",
+    "fecha_pub": "2026-12-07",
+    "capturada": "2026-12-09",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "mulyamiji-march-rangers-desierto",
+    "titulo": "Rangers aborígenes cuidan al lagarto que vive en familia",
+    "resumen": "En los desiertos del oeste de Australia, equipos de rangers aborígenes y dueños tradicionales recorren cada año sus tierras para contar madrigueras del mulyamiji, un eslizón que vive en grupos familiares, y protegerlo.",
+    "desarrollo": "Desde 2023 organizan la \"Mulyamiji March\", un relevamiento anual en parcelas de 10 hectáreas buscando madrigueras activas. Casi todos los sitios conocidos, unos 20, están en tierras gestionadas por pueblos originarios, entre ellos grupos warlpiri, martu y de Uluru-Kata Tjuta. En 2025, 172 rangers revisaron 106 sitios y hallaron 700 madrigueras; en 2026 fueron 141 rangers y 401 madrigueras, una baja que quizás expliquen las lluvias. Además controlan gatos y zorros asilvestrados, trabajan con escuelas y mayores, y celebraron con una ceremonia el aumento del animal.",
+    "emerge": "Una conservación que nace de la cultura propia, donde cuidar a un animal es también cuidar las historias del Ensueño y el vínculo con el territorio.",
+    "lugar": "Desiertos del oeste, Australia",
+    "fuente": "Mongabay",
+    "idioma": "en",
+    "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/",
+    "fecha_pub": "2026-12-04",
+    "capturada": "2026-12-09",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "pasaje-submarino-huertos-la-serena",
+    "titulo": "Vecinos de La Serena convierten un pasaje temido en huerta",
+    "resumen": "La agrupación Vecinos Población de Profesores, en La Serena, recuperó un tramo del pasaje \"Submarino\", asociado a la inseguridad, y lo transformó en huertos comunitarios que hoy los reúnen cada tarde.",
+    "desarrollo": "La junta vecinal, presidida por Cristina Milla, postuló a un fondo nacional para organizaciones y obtuvo unos 2,5 millones de pesos. Durante unos dos meses hicieron jornadas de limpieza, armaron las huertas y dieron talleres de autocultivo. Las personas mayores se sumaron con ganas, encontrando un lugar para moverse y encontrarse. Ahora los vecinos se juntan a la tarde a cuidar los cultivos, jugar a la lota y conversar. El proyecto formal terminó, pero quieren seguir encontrándose y recuperar otros espacios del barrio.",
+    "emerge": "La vecindad que vuelve a habitar lo que el miedo había vaciado, sembrando encuentro donde antes había abandono.",
+    "lugar": "La Serena, Región de Coquimbo, Chile",
+    "fuente": "Coquimbo Noticias",
+    "url": "https://coquimbonoticias.cl/2026/12/06/vecinos-de-la-serena-recuperan-el-tradicional-pasadizo-submarino-con-huertos-comunitarios/31206",
+    "fecha_pub": "2026-12-06",
+    "capturada": "2026-12-09",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "right-way-desert-fire",
     "titulo": "Fuego bueno: rangers aborígenes cuidan el desierto australiano",
     "resumen": "La Indigenous Desert Alliance reúne equipos de rangers aborígenes que vuelven a quemar el desierto 'a la manera correcta'. Con la guía de mayores y dueños tradicionales, combinan el fuego cultural con avionetas para prevenir incendios feroces.",
