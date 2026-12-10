@@ -1,5 +1,47 @@
 [
   {
+    "id": "guardianas-semillas-tilcara",
+    "titulo": "Más de cien guardianas de semillas se juntan en Tilcara",
+    "resumen": "Campesinas, agricultoras familiares y mujeres de comunidades indígenas de Jujuy, Salta y Misiones se encontraron en Tilcara para compartir cómo cuidan, eligen e intercambian las semillas de sus territorios.",
+    "desarrollo": "El encuentro \"Guardianas de semillas: mujeres que siembran, mujeres que conservan\" duró del 1 al 3 de diciembre de 2026 y lo impulsó Flor de Chipi Chapi, una organización de mujeres jujeñas que integra la Red Puna. Llegaron productoras de Santa Victoria Oeste, los Valles Calchaquíes, San Pedro, Perico, Tumbaya, Humahuaca y Yavi, y después se sumaron guardianas misioneras. Trabajaron con la lógica del diálogo de saberes y cerraron con una agenda colectiva para llevar a sus comunidades. Una productora de Humahuaca contó que conserva papas como la collareja, la majana y la santa maría para que se sigan comiendo y heredando.",
+    "emerge": "Las mujeres que guardan la semilla dejan de ser invisibles y se reconocen entre ellas como dueñas y transmisoras de un saber que alimenta el futuro.",
+    "lugar": "Tilcara, Quebrada de Humahuaca, Jujuy, Argentina",
+    "fuente": "El Tribuno de Jujuy",
+    "url": "https://eltribunodejujuy.com/municipios/2026-12-2-0-17-0-guardianas-de-semillas-del-pais-se-reunen-en-tilcara",
+    "fecha_pub": "2026-12-02",
+    "capturada": "2026-12-10",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "winkelhue-cerro-tupahue-recoleta",
+    "titulo": "Winkelhue: vecinos de Recoleta reviven una ladera del cerro",
+    "resumen": "En la cara norte del cerro San Cristóbal, que ellos llaman Tupahue, vecinos de Recoleta (Santiago) convirtieron un microbasural en un espacio autogestionado con bosque nativo, cultivos agroecológicos y talleres.",
+    "desarrollo": "La iniciativa nació en 2019, cuando un grupo de vecinos propuso transformar un sector abandonado de la ladera. Lo primero fue sacar un microbasural ilegal y empezar a recuperar un suelo de piedra y limo sin materia orgánica. Después reforestaron con flora nativa y armaron melgas agroecológicas para la comunidad. Hoy hay talleres ambientales, escuelas de verano para chicos del barrio, encuentros de arte y celebraciones del ciclo mapuche y andino. Se sostiene sobre todo con aportes de los propios vecinos y algunos fondos públicos, y todavía tiene pendientes la prevención de incendios, la accesibilidad y un vivero comunitario.",
+    "emerge": "Un cerro urbano que deja de ser patio trasero y vuelve a ser territorio cuidado en común, con memoria ancestral y chicos aprendiendo en la tierra.",
+    "lugar": "Recoleta, Santiago, Chile",
+    "fuente": "El Desconcierto",
+    "url": "https://eldesconcierto.cl/medio-ambiente/vecinos-recoleta-recuperan-ladera-olvidada-del-cerro-san-cristobal-reforestacion-y-agroecologia-n5458941",
+    "fecha_pub": "2026-05-24",
+    "capturada": "2026-12-10",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "mujeres-con-historias-montevideo",
+    "titulo": "Mujeres con Historias: una casa para envejecer juntas",
+    "resumen": "En la Ciudad Vieja de Montevideo, unas 24 mujeres mayores feministas de la organización Mujeres con Historias están transformando una casona cedida por la Intendencia en una vivienda colaborativa para vivir y envejecer en compañía.",
+    "desarrollo": "La idea surgió en 2014 a partir de una pregunta de la feminista Cristina Grela, y en 2019 el grupo se constituyó legalmente. En 2023 la Intendencia les cedió en comodato por 30 años un inmueble, y en 2024 recibieron la casona de la calle Reconquista. Con la Sociedad de Arquitectos lanzaron un concurso que recibió 54 propuestas: el proyecto ganador prevé 16 departamentos, cocina y comedor comunes, huerta en la terraza y una biblioteca abierta al barrio. Las residentes pagarían una cuota sin volverse propietarias. El gran obstáculo es conseguir financiamiento sin ser dueñas del edificio.",
+    "emerge": "Una vejez que no se vive en soledad ni en un geriátrico, sino en comunidad, con autonomía y las puertas abiertas al barrio.",
+    "lugar": "Ciudad Vieja, Montevideo, Uruguay",
+    "fuente": "Radio Universidad de Chile",
+    "url": "https://radio.uchile.cl/2026/08/05/y-si-construimos-una-casa-para-vivir-y-envejecer-juntas/",
+    "fecha_pub": "2026-08-05",
+    "capturada": "2026-12-10",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "papas-andinas-poscaya",
     "titulo": "Chicos kollas de Poscaya rescatan 74 nombres de papas andinas",
     "resumen": "En la escuela rural Inti Raymi de Poscaya, en los cerros de Salta, 17 alumnos de quinto y sexto grado entrevistaron a sus mayores para reconstruir la memoria de las papas andinas de su comunidad kolla.",
