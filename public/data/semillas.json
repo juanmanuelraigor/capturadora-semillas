@@ -1,5 +1,48 @@
 [
   {
+    "id": "manglar-tutoia-maranhao",
+    "titulo": "Pescadoras que vuelven a sembrar el manglar de Tutóia",
+    "resumen": "En Tutóia, en la costa de Maranhão (Brasil), vecinas y vecinos del lugar replantan un manglar que fue arrasado hace un siglo para producir sal. La ONG SamaÚma les compra las semillas y les paga por plantar y monitorear.",
+    "desarrollo": "El proyecto arrancó en 2024 y ya suma más de un millón de propágulos de especies nativas de mangle, además de obras para recuperar la circulación del agua. Antes de empezar, la organización pregunta quién usa el territorio y si la comunidad quiere restaurarlo; después contrata gente local, busca que al menos la mitad sean mujeres y sigue cada sitio tres años. Maria Elena Vieira, pescadora, conocía el bosque sólo por los relatos de su abuelo. Hoy cuenta que volvieron aves, cangrejos, peces y hasta monos, y que el ingreso por las semillas la sostiene cuando no hay temporada de camarón. Los resultados todavía no tienen verificación independiente.",
+    "emerge": "Un territorio que se cura cuando quienes lo habitan son los que siembran y cobran por cuidarlo.",
+    "lugar": "Tutóia, Maranhão, Brasil",
+    "fuente": "Mongabay",
+    "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/",
+    "idioma": "en",
+    "fecha_pub": "2026-12-09",
+    "capturada": "2026-12-11",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "biblioteca-teresa-perez-santa-rosa",
+    "titulo": "La biblioteca del barrio Escondido cumple 18 años",
+    "resumen": "En el barrio Escondido de Santa Rosa (La Pampa), la Biblioteca Popular Teresa Pérez nació del empuje de vecinas, vecinos y docentes de talleres de arte. Hoy es un espacio de encuentro con talleres, apoyo escolar, terminalidad secundaria y huerta.",
+    "desarrollo": "La biblioteca es una asociación civil sin fines de lucro que se armó hace 18 años con la solidaridad del barrio y el apoyo de personas e instituciones de la ciudad. Ofrece talleres artísticos, juegos populares, apoyo escolar y programas para terminar el secundario, y tiene una huerta comunitaria. Para festejar el aniversario organizó una fiesta popular el 12 de diciembre en el salón del barrio, con la murga Escondido y bandas locales. Ahí se sirve un guiso vegetariano cocinado con verduras de su propia huerta.",
+    "emerge": "Un barrio que se sostiene a sí mismo con libros, arte y verduras propias, y celebra lo que construyó en común.",
+    "lugar": "Santa Rosa, La Pampa, Argentina",
+    "fuente": "El Monterizo",
+    "url": "https://elmonterizo.com/el-barrio-escondido-celebra-18-anos-de-una-biblioteca-que-nacio-de-la-solidaridad-vecinal",
+    "fecha_pub": "2026-12-06",
+    "capturada": "2026-12-11",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "navidad-entre-todos-nuevalos",
+    "titulo": "Nuévalos arma su Navidad con las manos de todo el pueblo",
+    "resumen": "En Nuévalos, un pueblo aragonés cerca de Calatayud, tres agrupaciones locales convocan a chicos, jóvenes y mayores a fabricar juntos los belenes, los adornos y un árbol de deseos para sus calles.",
+    "desarrollo": "La Cofradía del Cristo Yacente, la Comisión de Fiestas y la asociación juvenil ArcMuévalos organizaron seis encuentros entre el 14 de noviembre y el 12 de diciembre de 2026. Hay un taller de figuras de barro para un belén comunitario junto al olivo del Torreón, jornadas de adornos en la ludoteca y manualidades con materiales reciclados. También se arman un muñeco de nieve y un arco de regalos para la plaza, y al final se pintan entre todos las figuras de arcilla. La idea es que la decoración no se compre sino que salga del trabajo compartido entre generaciones.",
+    "emerge": "Una fiesta que deja de consumirse y vuelve a hacerse en común, con las manos y la memoria del pueblo.",
+    "lugar": "Nuévalos, Zaragoza, España",
+    "fuente": "El Alto Jalón",
+    "url": "https://www.elaltojalon.es/texto-diario/mostrar/6095915/nuevalos-prepara-navidad-hecha-entre-todos-vecinos-crearan-belenes-adornos-arboles-decoraran-pueblo",
+    "fecha_pub": "2026-11-18",
+    "capturada": "2026-12-11",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "guardianas-semillas-tilcara",
     "titulo": "Más de cien guardianas de semillas se juntan en Tilcara",
     "resumen": "Campesinas, agricultoras familiares y mujeres de comunidades indígenas de Jujuy, Salta y Misiones se encontraron en Tilcara para compartir cómo cuidan, eligen e intercambian las semillas de sus territorios.",
