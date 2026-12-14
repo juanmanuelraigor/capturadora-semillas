@@ -1,5 +1,48 @@
 [
   {
+    "id": "red-semillas-libres-antioquia",
+    "titulo": "Custodios que guardan maíz, frijol y papa nativa en Antioquia",
+    "resumen": "La Red de Semillas Libres de Colombia sostiene una Casa Comunitaria de Semillas cerca de Medellín. Campesinos custodios cultivan, cuidan e intercambian variedades criollas y nativas y forman a nuevas generaciones.",
+    "desarrollo": "Juan Camilo Galeano Gómez, de 34 años, coordina la Casa Comunitaria de Semillas de la red en Antioquia. Allí se multiplican y reparten semillas nativas y criollas: maíces de altura, frijoles y papas nativas. Desde 2018 la red usa un Sistema Participativo de Garantías, en el que los mismos productores siguen y avalan la calidad de cada semilla. También arma Escuelas de Custodios de Semillas para que el saber pase entre generaciones. La dificultad es el recambio: la mayoría de los custodios ronda los 60 años y a muchos jóvenes les falta acceso a la tierra.",
+    "emerge": "La semilla vuelve a ser un bien común que se cuida en red y se hereda, no una mercancía.",
+    "lugar": "Antioquia, Colombia",
+    "fuente": "Agencia de Noticias Tierra Viva",
+    "url": "https://agenciatierraviva.com.ar/la-agroecologia-es-futuro-con-los-jovenes-en-el-campo-las-luchas-no-conocen-de-fronteras-tenemos-que-sonar-en-grande/",
+    "fecha_pub": "2026-12-09",
+    "capturada": "2026-12-14",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "domo-actua-villa-la-angostura",
+    "titulo": "Artistas y vecinos levantan un domo para las artes escénicas",
+    "resumen": "ACTUA, una asociación de artistas de Villa La Angostura, está terminando un domo en su terreno del barrio El Once. Lo arman en jornadas abiertas donde cualquier vecino puede sumarse.",
+    "desarrollo": "La asociación reúne a artistas de distintos géneros con un sueño de hace tiempo: un espacio propio para las artes escénicas. El domo ya está instalado en Las Frutillas 742 y ahora preparan gradas, contención y la instalación eléctrica. Organizan jornadas comunitarias de domingo a la tarde en las que no hace falta saber construir: se puede ayudar, cebar mate, registrar o donar materiales. Les falta el piso de madera y los baños, y para eso preparan un almuerzo a beneficio con varieté, música y teatro. Será el primer evento artístico bajo el domo, y ya espera un taller de circo.",
+    "emerge": "Un pueblo que construye con sus propias manos el lugar donde va a encontrarse a jugar y crear.",
+    "lugar": "Villa La Angostura, Neuquén, Argentina",
+    "fuente": "La Angostura Digital",
+    "url": "https://www.laangosturadigital.com.ar/2026/12/12/actua-redobla-sus-esfuerzos-para-terminar-el-domo-y-concretar-el-sueno-de-tener-su-propio-espacio-cultural/",
+    "fecha_pub": "2026-12-12",
+    "capturada": "2026-12-14",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "cavern-springs-cooperativa-colorado",
+    "titulo": "98 familias compran juntas la tierra bajo sus casas rodantes",
+    "resumen": "En Cavern Springs, entre Carbondale y Glenwood Springs (Colorado), los vecinos de un parque de casas rodantes se organizaron en cooperativa para comprar el terreno. Así evitan quedar a merced de un fondo inversor.",
+    "desarrollo": "En mayo de 2025 los residentes supieron que el dueño quería vender y que un inversor de Texas ya ofertaba. La ley estatal les daba 120 días; lograron una prórroga al detectar diferencias entre el aviso en inglés y en español. Formaron el Sopris Mountain Collective, presidido por María Judith Álvarez, y ofrecieron 23 millones de dólares, aceptados en junio. Juntaron fondos de cinco gobiernos locales, una fundación de salud, colectas vecinales y un préstamo de la red ROC USA. Viven unas 300 personas, muchas desde hace décadas y con ingresos bajos.",
+    "emerge": "Vecinos que dejan de ser inquilinos del suelo y pasan a gobernar juntos el lugar donde viven.",
+    "lugar": "Valle de Roaring Fork, Colorado, Estados Unidos",
+    "fuente": "Aspen Journalism",
+    "url": "https://aspenjournalism.org/residents-of-cavern-springs-under-contract-to-buy-their-mobile-home-park/",
+    "idioma": "en",
+    "fecha_pub": "2026-07-02",
+    "capturada": "2026-12-14",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "afimad-castana-madre-de-dios",
     "titulo": "Doce comunidades que viven del bosque en pie",
     "resumen": "En Madre de Dios, Perú, la Asociación Forestal Indígena AFIMAD reúne a doce comunidades nativas. Juntas recolectan y venden castaña y huicungo para sostenerse sin talar la selva.",
