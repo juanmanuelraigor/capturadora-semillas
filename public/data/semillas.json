@@ -1,5 +1,48 @@
 [
   {
+    "id": "herbolario-campesinas-huaylillas",
+    "titulo": "Nueve campesinas escriben el saber de las plantas de sus abuelas",
+    "resumen": "En la comunidad Juan Velasco Alvarado, en la sierra norte del Perú, nueve agricultoras recorrieron la montaña para registrar 76 especies. Con lo que aprendieron de sus madres y abuelas armaron un herbolario propio.",
+    "desarrollo": "La idea surgió con educadores de la ONG Proyecto Amigo, que les propusieron dejar por escrito lo que sabían. Entre diciembre de 2023 y marzo de 2024 salieron con especialistas a recolectar, fotografiar y anotar hierbas medicinales, aromáticas, árboles y frutos. Viven en Huaylillas, a más de 4.200 metros, un sitio prioritario de conservación desde 2018 con 27 lagunas. Aun así, 71 concesiones mineras cubren cerca del 98% del área; según la nota, ninguna está todavía en explotación, aunque ya sienten el ruido y el polvo de la minería cercana. Ellas siguen cultivando y juntando sus plantas.",
+    "emerge": "Un saber que pasaba de boca en boca se vuelve memoria común y una manera de cuidar la montaña.",
+    "lugar": "Huaylillas, Sánchez Carrión, La Libertad, Perú",
+    "fuente": "elDiarioAR / Mongabay Latam",
+    "url": "https://www.eldiarioar.com/blog/relatos-ambientales/campesinas-peru-herbolario-plantas-medicinales-mineria_132_13717369.html",
+    "fecha_pub": "2026-12-04",
+    "capturada": "2026-12-17",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "biblioteca-el-hormiguero-arana",
+    "titulo": "El Hormiguero: quince años de una biblioteca hecha en minga",
+    "resumen": "En Arana, en las afueras de La Plata, familias que habían recuperado tierras reservaron una parte para una biblioteca y una plaza. Quince años después la sostienen en asamblea, con murga, huerta, candombe y fútbol.",
+    "desarrollo": "Nació el 30 de octubre de 2011, después de una charla alrededor del fuego en el barrio La Aceitera. Empezó en una casilla de chapa con merendero; las hormigas que salían del piso le dieron el nombre. Cuando quedó chica, la comunidad levantó en unos siete años de mingas una sede de quincha, con techo vivo, en terrenos fiscales del ferrocarril. No recibe plata del Estado: vive del trabajo comunitario y del aporte de sus socios. Buena parte de la tarea diaria recae en pocas mujeres, y hoy el desafío es repartir mejor ese cuidado. Quienes de chicos salían en la murga ahora vuelven de jóvenes y adultos.",
+    "emerge": "Un barrio que, al repartir la tierra, guardó un lugar para lo común y lo sigue construyendo entre generaciones.",
+    "lugar": "Arana, La Plata, Buenos Aires, Argentina",
+    "fuente": "Huella del Sur",
+    "url": "https://huelladelsur.ar/2026/12/12/construir-lo-comun-en-tiempos-de-individualismo-quince-anos-de-la-biblioteca-popular-el-hormiguero-de-arana/",
+    "fecha_pub": "2026-12-12",
+    "capturada": "2026-12-17",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "cipreses-rio-guadalupe-kerr",
+    "titulo": "Después de la inundación, vuelven a plantar los cipreses del río",
+    "resumen": "En el condado de Kerr, Texas, voluntarios y dueños de campos replantan las orillas del río Guadalupe, arrasadas por la crecida de 2025. Usan plantines nacidos de semillas juntadas en el mismo lugar.",
+    "desarrollo": "La crecida de julio de 2025 mató a más de cien personas y destrozó las orillas. Poco después, el Jardín Botánico de San Antonio y el centro de naturaleza Riverside empezaron a organizar la vuelta de los árboles. Se juntaron más de 850.000 semillas y cerca de una docena de viveros criaron los plantines, aunque germinó apenas un tercio de las de ciprés. Otra crecida, en julio de 2026, se llevó parte de lo plantado. Desde el 5 de noviembre hay plantaciones regulares con voluntarios; la meta es llegar a 50.000 árboles en dos años. Los amenazan los ciervos y la sequía, y tardarán décadas en ser grandes.",
+    "emerge": "Una comunidad en duelo que se cura junto con su río, plantando árboles que verán crecidos otras generaciones.",
+    "lugar": "Condado de Kerr, Texas, Estados Unidos",
+    "fuente": "The Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/24/texas-floods-trees-guadalupe-river-recovery-kerr-county/",
+    "idioma": "en",
+    "fecha_pub": "2026-11-24",
+    "capturada": "2026-12-17",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
     "id": "manglares-g6-pitas-sabah",
     "titulo": "Seis aldeas replantan el manglar que les arrasó una camaronera",
     "resumen": "En Pitas, al norte de Borneo, las comunidades tombonuo, rungus y suluk del colectivo G6 reponen el manglar a mano. Se guían por la luna, las mareas y las estaciones para saber qué plantar y dónde.",
