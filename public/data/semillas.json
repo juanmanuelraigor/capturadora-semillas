@@ -1,5 +1,47 @@
 [
   {
+    "id": "osos-andinos-pumataki-pillco",
+    "titulo": "Una comunidad quechua que aprende a mirar a sus osos",
+    "resumen": "En Pumataki, una reserva que gestiona la comunidad quechua de Pillco Grande junto al Parque Nacional del Manu (Perú), Maribel Pacco y sus vecinos usan cámaras trampa para conocer a los osos andinos que viven en su bosque.",
+    "desarrollo": "Maribel Pacco, conservacionista quechua, se formó en el uso de cámaras trampa y GPS y empezó a recorrer el bosque convocando a su comunidad. Las cámaras ya distinguieron 10 osos andinos por las manchas de la cara, los primeros registros de la especie en la zona. También aparecieron gato de nubes, pudú, puma, zarigüeyas y coatíes. Con esas imágenes, Maribel les enseña a los chicos la vida del oso en quechua. Lo más difícil es sumar gente, porque muchas familias están ocupadas en ganarse el sustento, pero la mirada sobre la fauna está cambiando.",
+    "emerge": "Una comunidad que vuelve a sentirse parte del bosque y lo cuida conociéndolo en su propia lengua.",
+    "lugar": "Pumataki, zona de amortiguamiento del Parque Nacional del Manu, Perú",
+    "fuente": "Mongabay Latam",
+    "url": "https://es.mongabay.com/short-article/2026/11/peru-comunidad-quechua-proyecto-camaras-trampa-osos-andinos-reserva/",
+    "fecha_pub": "2026-11-27",
+    "capturada": "2026-12-18",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "plaza-la-pergola-quilpue",
+    "titulo": "Vecinos de Quilpué le enseñan a su plaza a guardar la lluvia",
+    "resumen": "La Junta de Vecinos 44 de Población Esperanza, en Quilpué (Chile), restauró la plaza La Pérgola, que se venía lavando por la erosión, con obras sencillas para atrapar el agua de lluvia y plantas nativas.",
+    "desarrollo": "La plaza está en pendiente y el agua que corría por ella se fue llevando el suelo y la vegetación durante años. La junta vecinal encabezó el proyecto con fondos del Fondo de Protección Ambiental del Ministerio del Medio Ambiente. Construyeron pequeños muros de contención, medialunas, terrazas de desvío y jardines de lluvia que nivelan el terreno y dejan infiltrar el agua, usando materiales reciclados del lugar y enmiendas orgánicas. Plantaron especies nativas y sumaron cartelería educativa. Hubo talleres para que los vecinos aprendan sobre erosión y cuidado del agua y del suelo, y hoy la plaza funciona como espacio demostrativo.",
+    "emerge": "Un barrio que deja de ver el agua como problema y empieza a cosecharla y a sanar su propio suelo.",
+    "lugar": "Población Esperanza, Quilpué, Región de Valparaíso, Chile",
+    "fuente": "G5 Noticias",
+    "url": "https://g5noticias.cl/2026/12/17/vecinos-de-quilpue-finalizan-proyecto-de-restauracion-ecologica-de-plaza-la-pergola/",
+    "fecha_pub": "2026-12-17",
+    "capturada": "2026-12-18",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "tejer-mis-raices-santa-ana-rayon",
+    "titulo": "Chicos de la Mixteca vuelven a tejer la palma",
+    "resumen": "En Santa Ana Rayón (Oaxaca, México), estudiantes y docentes del Telebachillerato Comunitario 044, con artesanas y familias, impulsan \"Aprendiendo a tejer mis raíces\" para que los jóvenes recuperen el tejido de palma.",
+    "desarrollo": "En el pueblo la palma abunda, pero el oficio de tejerla se fue perdiendo y el plástico ganó terreno. El docente Ángel Lara Reyes coordina el proyecto con alumnos de tercer y quinto semestre, que hacen talleres y actividades comunitarias junto a artesanas y madres y padres. Por ahora están haciendo un diagnóstico de la comunidad. Tejen bolsas, sombreros, tenates y canastos como alternativa al plástico. Se proponen cosechar la palma silvestre con cuidado, armar grupos de productores con pago justo y llevar la experiencia a San Juan Cieneguilla, Zapotitlán Lagunas y Guadalupe del Recreo.",
+    "emerge": "Jóvenes que vuelven a anudarse con sus mayores y su territorio a través de las manos.",
+    "lugar": "Santa Ana Rayón, Santiago Tamazola, Mixteca de Oaxaca, México",
+    "fuente": "Diario Marca",
+    "url": "https://www.diariomarca.com.mx/2026/12/jovenes-de-la-mixteca-rescatan-el-tejido-ancestral-de-palma/",
+    "fecha_pub": "2026-12-16",
+    "capturada": "2026-12-18",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "herbolario-campesinas-huaylillas",
     "titulo": "Nueve campesinas escriben el saber de las plantas de sus abuelas",
     "resumen": "En la comunidad Juan Velasco Alvarado, en la sierra norte del Perú, nueve agricultoras recorrieron la montaña para registrar 76 especies. Con lo que aprendieron de sus madres y abuelas armaron un herbolario propio.",
