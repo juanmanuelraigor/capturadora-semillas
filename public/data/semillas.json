@@ -1,5 +1,48 @@
 [
   {
+    "id": "estuario-cowichan-quwutsun",
+    "titulo": "Cowichan: tirar un dique para que vuelva la marea y la comida propia",
+    "resumen": "En la isla de Vancouver, Canadá, el pueblo Cowichan quita un viejo dique para que el mar vuelva a entrar al estuario. Después replanta ahí sus alimentos y medicinas tradicionales, criados en su propio vivero.",
+    "desarrollo": "El plan para retirar el dique Dinsdale, de 1.700 metros, se anunció en 2023 y lo empujan Cowichan Tribes junto a un laboratorio de ecología indígena de la UBC y dos organizaciones de conservación. El vivero Nurturing Fields, de dos hectáreas, cría unas 50 especies de comida y medicina, como camas y bayas de saúco, que luego pasan a las islas del estuario. En la marisma Koksilah ya se sacaron 1.000 metros de dique y volvieron las juncias. Hubo dos años de demoras por juicios de vecinos opositores y un fallo que frenó un tramo. En 2024 hicieron un festín con alimentos del propio territorio.",
+    "emerge": "Un pueblo que vuelve a comer de su tierra mientras le devuelve al agua el lugar que le habían quitado.",
+    "lugar": "Estuario de Cowichan, isla de Vancouver, Columbia Británica, Canadá",
+    "fuente": "The Tyee",
+    "url": "https://thetyee.ca/News/2026/12/15/Vancouver-Island-Fresh-Start-Parched-Estuary/",
+    "idioma": "en",
+    "fecha_pub": "2026-12-15",
+    "capturada": "2026-12-20",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "cine-comunitario-barrio-nuevo-la-plata",
+    "titulo": "Barrio Nuevo filma sus propias historias",
+    "resumen": "En Barrio Nuevo, La Plata, vecinas y vecinos del comedor Sor María Ludovica hicieron dos cortos con sus propias historias. Los estrenaron gratis en la plaza del barrio.",
+    "desarrollo": "Salió de un taller de cine comunitario que se armó en la sede del comedor, en 16 entre 525 y 526, con apoyo de las áreas de cultura municipal y provincial. Sumaron a estudiantes del Plan FinEs y a quienes hacen piñatas en el taller del lugar. Cada quien trajo un relato y entre todos los fundieron en dos cortos: uno sobre los tiempos y espacios de las mujeres, otro sobre terminar la escuela de grandes en pandemia. Nadie había actuado ni filmado antes; lo más difícil, cuentan, fue aprender a escucharse. La función fue el 13 de diciembre, con show para chicos.",
+    "emerge": "Un barrio que deja de ser contado por otros y empieza a narrarse a sí mismo, en voz colectiva.",
+    "lugar": "Barrio Nuevo, La Plata, Buenos Aires, Argentina",
+    "fuente": "mediosUNLP",
+    "url": "https://medios.unlp.edu.ar/cine-comunitario-en-barrio-nuevo-historias-que-nacen-de-lo-colectivo/",
+    "fecha_pub": "2026-12-18",
+    "capturada": "2026-12-20",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "la-tosquera-crecida-corrientes",
+    "titulo": "La Tosquera se organiza sola frente a la crecida",
+    "resumen": "En La Tosquera, barrio popular del sur de Corrientes, los vecinos se coordinan por mensajes para cocinar, repartir ropa y víveres y llegar en canoa a quienes quedaron aislados por el agua.",
+    "desarrollo": "El barrio nació en 2010 y está en el registro de barrios populares. Con la crecida del Paraná y las lluvias, la referente Aurora Lucena cuenta que algunas familias cocinan en sus casas, otras prestan el patio para resguardar los caballos de los carreros y un grupo de mensajes avisa dónde hay comida y donaciones. A la zona de Piedra Colorada solo se llega en bote, y la luz está cortada por seguridad; el agua potable llega en camiones. Este año reconstruyeron el salón comunitario y el comedor con materiales más resistentes, junto a Techo.",
+    "emerge": "Cuando el agua sube, lo que sostiene es la red de vecinas que ya estaba tejida antes.",
+    "lugar": "Barrio La Tosquera, Corrientes, Argentina",
+    "fuente": "Diario El Libertador",
+    "url": "https://www.diarioellibertador.com.ar/organizacion-vecinal-en-la-tosquera-ante-las-crecidas/",
+    "fecha_pub": "2026-12-19",
+    "capturada": "2026-12-20",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "manglares-mujeres-londji",
     "titulo": "Las mujeres de Londji que replantan su manglar",
     "resumen": "En la aldea costera de Londji, en Camerún, las mujeres que ahúman pescado se organizaron en una asociación para regenerar el manglar del que depende su vida. Lo sostienen junto a la red REFACOF.",
