@@ -1,5 +1,47 @@
 [
   {
+    "id": "arroyos-vivos-rafaela",
+    "titulo": "Rafaela: vecinos y alumnos replantan donde nace el arroyo",
+    "resumen": "En el suroeste de Rafaela, dos comisiones vecinales, escuelas y la Red Ambiental del Oeste Santafesino plantaron 130 árboles y arbustos nativos junto a una laguna de retardo. Ahí nace el curso de agua conocido como Cuculucito.",
+    "desarrollo": "La plantación fue el sábado 12 de diciembre de 2026, entre los barrios Amancay y Antártida Argentina. Forma parte de Arroyos Vivos, un proyecto de la Red que ya había llevado especies nativas al Bajo Grossi. Pusieron algarrobos, aromitos, cina cina, guayabo colorado, palo tinta y talas, donados por el ministerio de Ambiente provincial. Alumnos de la escuela Amancay y del Colegio Nacional participan además del monitoreo del agua. La universidad local y el municipio acompañan. Ahora viene la parte lenta: mantener y seguir cada planta, con una invitación abierta a sumarse como voluntario.",
+    "emerge": "Barrios que dejan de ver un desagüe y empiezan a cuidar un arroyo desde su nacimiento.",
+    "lugar": "Barrios Amancay y Antártida Argentina, Rafaela, Santa Fe, Argentina",
+    "fuente": "Bien Despiertos",
+    "url": "https://biendespiertos.com/plantaron-130-arboles-nativos-en-la-laguna-de-retardo-de-los-barrios-amancay-y-antartida-argentina/",
+    "fecha_pub": "2026-12-14",
+    "capturada": "2026-12-21",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "el-ciempies-arucas",
+    "titulo": "El Ciempiés empieza a levantar sus 26 casas compartidas",
+    "resumen": "En Arucas, Gran Canaria, la cooperativa El Ciempiés puso la primera piedra de 26 viviendas para mayores y jóvenes. Nadie las compra ni las alquila: son de la cooperativa, y sus socios las habitan a cambio de un canon.",
+    "desarrollo": "La idea surgió en 2019, de iniciativas de cohousing, y las obras arrancaron el 10 de diciembre de 2026, Día de los Derechos Humanos, con un acto en La Fuentecilla. El suelo se consiguió en cesión de uso y el conjunto, con amplios espacios comunes, se diseñó junto al equipo Arquitectos de Familia. La cooperativa no tiene fines de lucro y entiende la vivienda como un derecho, no como una inversión. Desde 2022 trabaja en red con otros proyectos parecidos de Canarias. También recibió aportes públicos del Estado español y del gobierno canario. Entre la idea y la primera piedra pasaron unos siete años.",
+    "emerge": "Una forma de habitar donde distintas edades comparten la vida y la casa deja de ser mercancía.",
+    "lugar": "La Fuentecilla (Santidad), Arucas, Gran Canaria, España",
+    "fuente": "elDiario.es (Canarias Ahora)",
+    "url": "https://www.eldiario.es/canariasahora/sociedad/arucas-estrena-modelo-vivienda-cooperativa-comienzan-obras-ciempies_1_13728083.html",
+    "fecha_pub": "2026-12-10",
+    "capturada": "2026-12-21",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "murga-del-monte-obera",
+    "titulo": "Murga del Monte: 26 años de vecinos en escena en Oberá",
+    "resumen": "En Oberá, Misiones, un grupo de teatro comunitario reúne desde el 2000 a vecinos de todas las edades, de chicos a ancianos. Tienen galpón propio, y unas 150 personas pasan por ahí cada semana.",
+    "desarrollo": "La Murga del Monte nació el 9 de junio de 2000 en el edificio que hoy es la Casa del Bicentenario. Durante años anduvo por galpones alquilados y espacios prestados por familias y una cooperativa agrícola. En 2008 completó la compra de su sede, con subsidios del Instituto Nacional del Teatro y de la provincia. La sostiene una asociación civil que preside Cuca Stevenson, y el elenco se va renovando. El galpón todavía es frío en invierno: el desafío es mantenerlo y volverlo de a poco un teatro. Para festejar los 26 años repusieron La Fiesta de la Cretona y recibieron a grupos de Berisso y Posadas.",
+    "emerge": "Un pueblo que se cuenta a sí mismo en escena y descubre que hay lugar para todas las edades.",
+    "lugar": "Oberá, Misiones, Argentina",
+    "fuente": "Primera Edición",
+    "url": "https://www.primeraedicion.com.ar/nota/101116657/murga-del-monte-celebra-26-anos-obera/",
+    "fecha_pub": "2026-06-23",
+    "capturada": "2026-12-21",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "estuario-cowichan-quwutsun",
     "titulo": "Cowichan: tirar un dique para que vuelva la marea y la comida propia",
     "resumen": "En la isla de Vancouver, Canadá, el pueblo Cowichan quita un viejo dique para que el mar vuelva a entrar al estuario. Después replanta ahí sus alimentos y medicinas tradicionales, criados en su propio vivero.",
