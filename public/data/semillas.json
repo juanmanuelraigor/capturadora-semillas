@@ -1,5 +1,48 @@
 [
   {
+    "id": "refugio-marino-chepu-ahuenco",
+    "titulo": "Buzos de Chepu dejan descansar su mar durante cinco años",
+    "resumen": "El sindicato de pescadores artesanales y buzos mariscadores del río Chepu, en Chiloé, creó un refugio marino voluntario de 15 hectáreas en Ahuenco. Dejan de extraer locos, erizos, lapas y algas para que el ecosistema se recupere.",
+    "desarrollo": "La zona está dentro del área de manejo que el propio sindicato administra frente a Ahuenco, en la comuna de Ancud. Sus integrantes, en su mayoría buzos y encabezados por José Miguel Villarroel, decidieron suspender la extracción por cinco años. Vigilan el área con un sistema de monitoreo comunitario de dos cámaras de largo alcance, con visión óptica y térmica, que les ahorra horas de patrullaje y combustible y los expone menos a conflictos con la pesca ilegal. Se capacitaron en turismo responsable y monitoreo, con apoyo del Ministerio del Medio Ambiente, PNUD y GEF. Este verano van a estudiar si los visitantes pagarían por recorrer el refugio, para que se sostenga solo.",
+    "emerge": "Pescadores que pasan de sacar del mar a cuidarlo, y apuestan a que el descanso del territorio también los sostenga a ellos.",
+    "lugar": "Ahuenco, Ancud, Chiloé, Chile",
+    "fuente": "Ladera Sur",
+    "url": "https://laderasur.com/articulo/pescadores-artesanales-de-chepu-inauguran-zona-voluntaria-de-proteccion-para-recuperar-la-biodiversidad-marino-costera-de-chiloe/",
+    "fecha_pub": "2026-12-16",
+    "capturada": "2026-12-25",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "cena-miercoles-nightingale-brunswick",
+    "titulo": "La cena de los miércoles que volvió familia a un edificio",
+    "resumen": "En The Village, un conjunto de viviendas sin fines de lucro en Brunswick, Melbourne, Sandra abre su departamento cada miércoles a una cena para todo el vecindario. A su alrededor creció una red de ayuda mutua entre vecinos.",
+    "desarrollo": "La cena empezó hace un par de años, cuando Sandra quiso acompañar a su vecina Hilary tras la muerte de su marido y ella prefirió una mesa compartida antes que sentirse una carga. Cada semana tiene un tema de comida inspirado en viajes o en el origen de alguien. Cuando a Tim, el marido de Sandra, le diagnosticaron cáncer, la cena siguió rotando por otros departamentos. El edificio, levantado por Nightingale y vendido al costo por sorteo, tiene patios, terrazas verdes y lavaderos compartidos. Los vecinos sostienen un chat común, 'hadas' que dejan paquetes en las puertas, una caja común con reintegros del reciclaje, noches de juegos y fiestas en la calle.",
+    "emerge": "Frente a la soledad urbana, una mesa abierta cada semana muestra que se puede volver a vivir entre vecinos que se cuidan como parientes.",
+    "lugar": "Brunswick, Melbourne, Australia",
+    "fuente": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+    "idioma": "en",
+    "fecha_pub": "2026-12-20",
+    "capturada": "2026-12-25",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "sombreros-palma-costa-batel",
+    "titulo": "Estudiantes de un paraje correntino aprenden el sombrero de palma",
+    "resumen": "Catorce alumnos de una escuela secundaria rural de Costa Batel, en Goya, notaron que quienes tejen sombreros de palma son gente mayor. Se pusieron a aprender el oficio con los artesanos del lugar para que no se pierda.",
+    "desarrollo": "La idea salió de los propios chicos de la extensión áulica del Colegio Mahatma Gandhi, que funciona en la Escuela 683 del paraje, con unos 45 alumnos. Investigaron el origen del oficio y aprendieron sus cinco pasos a mano: cortar las hojas de caranday o yatay, curar la fibra, trenzar, planchar y coser. Los artesanos de la zona les prestaron herramientas, piezas y relatos. El proyecto pasó por las instancias zonal y provincial y fue reconocido en la Feria Nacional de Ciencias 2026, en la categoría de arte y modalidad rural. Ahora planean talleres comunitarios para enseñarle la técnica a otros jóvenes.",
+    "emerge": "Una generación joven que elige volverse aprendiz de sus mayores y tejer con las manos la continuidad de su cultura.",
+    "lugar": "Paraje Costa Batel, Yatay Tí Calle, Goya, Corrientes, Argentina",
+    "fuente": "El Monterizo",
+    "url": "https://elmonterizo.com/en-un-paraje-de-corrientes-aprendieron-el-oficio-de-sus-abuelos-y-ahora-los-premian-en-todo-el-pais",
+    "fecha_pub": "2026-10-30",
+    "capturada": "2026-12-25",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "rangatahi-rio-kaihu",
     "titulo": "Los jóvenes maoríes que le devuelven la vida al río Kaihu",
     "resumen": "En Te Tai Tokerau (Northland, Nueva Zelanda), rangatahi maoríes del fideicomiso Whakatō te Kākano plantan especies nativas a orillas del río Kaihu. Aprenden a leer la salud del agua, a cultivar kai y a cuidar el awa que sus mayores recuerdan limpio.",
