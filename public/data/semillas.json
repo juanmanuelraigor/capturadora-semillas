@@ -1,5 +1,47 @@
 [
   {
+    "id": "asadas-agua-bosque-costa-rica",
+    "titulo": "Los acueductos vecinales que compran tierra para sembrar bosque",
+    "resumen": "En Costa Rica, las ASADAS, asociaciones comunitarias sin fines de lucro que llevan el agua a un tercio de la población, compran terrenos y reforestan alrededor de sus nacientes. Así cuidan desde abajo la fuente de la que beben.",
+    "desarrollo": "Hay 1.344 ASADAS en todo el país y manejan cerca del 82% de las fuentes registradas para consumo humano, unas 4.337 nacientes. En Tapezco, Alajuela, la asociación que abastece a 540 hogares fue comprando 6,5 hectáreas a lo largo de 18 años y plantó unos 1.300 árboles nativos. En Pueblo Nuevo, con menos de 300 abonados, protegen 62 hectáreas con siete nacientes. Las ligas regionales suman más: CUENCA cuida al menos 127 hectáreas y la federación de El Chayote compró unas 100, tras 26 años de trabajo local. El gran riesgo es la agricultura intensiva y los agroquímicos cerca de las fuentes.",
+    "emerge": "El agua deja de ser un servicio que se consume para volverse un bosque que la comunidad siembra y cuida.",
+    "lugar": "Tapezco (Alajuela) y Pueblo Nuevo, Costa Rica",
+    "fuente": "Ecoticias",
+    "url": "https://www.ecoticias.com/eco-america/costa-rica-compran-tierras-recuperan-bosques-agua",
+    "fecha_pub": "2026-12-20",
+    "capturada": "2026-12-27",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "nidos-aymara-quipisca",
+    "titulo": "Nidos de lengua aymara: abuelas, juegos y canciones en la escuela",
+    "resumen": "En Quipisca, Alto Hospicio e Iquique, tres nidos lingüísticos reúnen a niñas y niños con maestras y sabias aymaras para que la lengua vuelva a circular. Cierran su primer año con mucho vocabulario aprendido y el desafío de llevarla a la casa.",
+    "desarrollo": "Los nidos funcionan en la Escuela Yatichawi de Quipisca, el Colegio Metodista Robert Johnson de Alto Hospicio y la Escuela Chipana de Iquique, impulsados por la Universidad Arturo Prat con apoyo de ONU Mujeres. Cada uno tiene su método: estaciones de juego, dibujo y palabras en uno, música y cuentos en otro, y en Quipisca un trabajo entre generaciones. Los sostienen educadoras como la yatichiri Novelia Amaro y Marisela Challapa, junto a las familias. La transmisión se había cortado por discriminación y migración. Para 2027, en Quipisca quieren que los chicos pasen de reconocer palabras a hablarlas.",
+    "emerge": "Una lengua que se creía perdida vuelve a pasar de las mayores a las infancias jugando.",
+    "lugar": "Quipisca, Alto Hospicio e Iquique, Chile",
+    "fuente": "Edición Cero",
+    "url": "https://edicioncero.cl/2026/12/en-quipisca-y-alto-hospicio-nidos-linguisticos-cierran-2026-con-aprendizajes-y-desafios-para-transmitir-el-aymara",
+    "fecha_pub": "2026-12-26",
+    "capturada": "2026-12-27",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "club-de-madres-la-sauce-beccar",
+    "titulo": "Club de Madres de La Sauce: 40 años de biblioteca que sostiene barrio",
+    "resumen": "En Villa La Sauce, Béccar, la Biblioteca Popular Club de Madres nació en 1986 con cuatro libros y hoy es el corazón del barrio. Ahí se presta, se alfabetiza, se termina la escuela y se acompaña a quienes atraviesan consumos.",
+    "desarrollo": "La fundó Cristina Vallejos al volver del exilio, primero como espacio donde las mujeres traían sus problemas; en los primeros años hubo ollas y hasta una cooperativa de pañales. En 2008 empezaron a levantar el edificio actual de tres pisos. Hoy la preside Paola Fernández y la sostienen unas 50 personas entre trabajadoras y voluntarias. Tiene más de 45.000 libros y unas 700 personas socias, con apoyo escolar, primaria y secundaria para adultos, cursos con título oficial y un dispositivo comunitario para consumos. Les faltan voluntarios y el barrio sigue sin servicios básicos completos.",
+    "emerge": "Una biblioteca que se vuelve casa común, donde leer y cuidarse son la misma tarea.",
+    "lugar": "Villa La Sauce, Béccar (San Isidro), Buenos Aires, Argentina",
+    "fuente": "Qué Pasa",
+    "url": "https://www.quepasaweb.com.ar/beccar-la-biblioteca-popular-de-la-sauce-cumplio-40-anos-construyendo-comunidad/",
+    "fecha_pub": "2026-05-27",
+    "capturada": "2026-12-27",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "guardianes-tortugas-kemaman",
     "titulo": "Ex recolectores de huevos que ahora cuidan las tortugas del río",
     "resumen": "En las orillas del río Kemaman, en la costa este de Malasia peninsular, trece vecinos que antes juntaban huevos de tortuga de río para comer hoy patrullan de noche para protegerlos. Se llaman Terrapin Guardians y trabajan con la Turtle Conservation Society of Malaysia.",
