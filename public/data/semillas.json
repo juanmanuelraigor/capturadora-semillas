@@ -1,5 +1,35 @@
 [
   {
+    "id": "cidaku-plumas-huaulu-seram",
+    "titulo": "Huaulu: el rito de iniciación que ya no caza cacatúas",
+    "resumen": "En el norte de la isla de Seram, Indonesia, el pueblo huaulu cambió su ceremonia de paso a la adultez. Los jóvenes siguen luciendo el tocado de plumas de cacatúa, pero ahora hecho con plumas caídas y no con aves cazadas.",
+    "desarrollo": "El Cidaku marca el paso de los varones huaulu a la adultez; el tocado puheliam lleva plumas de la cacatúa de cresta salmón, que simbolizan vida sagrada, paz y coraje. Con el ave en peligro y su caza prohibida, ancianos, cazadores tradicionales y autoridades de conservación conversaron hasta acordar un cambio. Hoy usan plumas mudadas que llegan de centros de rescate y zoológicos, y guardan los tocados en una caja seca dentro del Baileo, la casa comunal. Algunos mayores temían que el rito perdiera su vínculo con la valentía; los jóvenes lo celebraron porque ya costaba encontrar aves.",
+    "emerge": "Una tradición que se transforma desde adentro para seguir viva sin dañar al ser que honra.",
+    "lugar": "Norte de la isla de Seram, Maluku, Indonesia",
+    "fuente": "Mongabay",
+    "url": "https://news.mongabay.com/2026/08/on-an-indonesian-island-an-ancient-ritual-evolves-to-protect-an-endangered-cockatoo/",
+    "idioma": "en",
+    "fecha_pub": "2026-08-18",
+    "capturada": "2026-12-31",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
+    "id": "guardianes-dugongos-koh-libong",
+    "titulo": "Koh Libong: pescadores que cuidan a los dugongos y su pradera",
+    "resumen": "En la isla de Koh Libong, Tailandia, una red de vecinos llamada Guardianes del Dugongo cuida a estos mamíferos marinos. Pescadores, chicos y científicos rescatan animales varados, cuentan con drones y ensayan proteger las praderas de pastos marinos.",
+    "desarrollo": "La red nació en 2011 y une a vecinos de ocho aldeas (unos 3.000 habitantes) con científicos y organismos públicos. Impulsó formas de pescar y navegar que no dañan a los dugongos, y da talleres de ecología marina, rescate y relevamiento de datos para chicos, adolescentes y adultos, coordinados por Tipusa Sangsawang. Tras perder hasta la mitad de los pastos marinos entre 2020 y 2024, la población cayó a quizás 10 animales; en 2026 los conteos estimaron 33 y se vieron madres con crías. Ahora prueban jaulas sobre pastos en cinco sitios y preparan un ensayo de trasplante de tres años.",
+    "emerge": "Una comunidad pesquera que se vuelve guardiana y científica de su propio mar.",
+    "lugar": "Isla Koh Libong, provincia de Trang, Tailandia",
+    "fuente": "Mongabay",
+    "url": "https://news.mongabay.com/2026/05/thai-island-community-rallies-to-protect-beloved-dugongs-revive-declining-seagrass/",
+    "idioma": "en",
+    "fecha_pub": "2026-05-21",
+    "capturada": "2026-12-31",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
     "id": "alerta-fuego-lago-verde-alter-do-chao",
     "titulo": "Alter do Chão: vecinos que vigilan el fuego por WhatsApp",
     "resumen": "En Alter do Chão, en el Pará amazónico, la asociación de vecinos del Lago Verde armó un sistema propio de alerta de incendios. Cualquiera reporta un foco por teléfono o WhatsApp y un equipo voluntario lo verifica.",
