@@ -1,5 +1,34 @@
 [
   {
+    "id": "van-panchayat-manar-champawat",
+    "titulo": "Manar: las mujeres que le devolvieron el bosque a su aldea",
+    "resumen": "En Manar, un pueblo de montaña de Uttarakhand, India, un consejo forestal comunitario impulsado por mujeres recuperó un bosque que estaba pelado. Lo cercan, lo replantan con especies nativas y lo limpian antes de cada temporada de incendios.",
+    "desarrollo": "Todo arrancó en 2000, cuando las mujeres caminaban 7 u 8 km por día para juntar forraje y leña y los manantiales se secaban. Bhagirathi Devi, a quien llaman \"Van Amma\", armó con otras vecinas un van panchayat y fue elegida su primera sarpanch por unanimidad. Cercaron el monte con piedras y espinos, sacaron la lantana invasora, plantaron robles banj y otras nativas y vedaron el pastoreo dos años. Hoy hay 11,6 hectáreas revividas, cada familia aporta 20 rupias al mes para pagar a la guardiana y no hubo incendios desde que empezaron. Igual pelean fuegos sin equipo y casi sin paga.",
+    "emerge": "Un bosque que vuelve porque las mujeres que lo necesitan se organizaron para cuidarlo como un común.",
+    "lugar": "Manar, distrito de Champawat, Uttarakhand, India",
+    "fuente": "The Better India",
+    "url": "https://thebetterindia.com/conservation/nature/uttarakhand-women-community-forest-restoration-fire-prevention-12838354",
+    "idioma": "en",
+    "fecha_pub": "2026-11-24",
+    "capturada": "2027-01-01",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "navidad-vecinal-la-yaguita",
+    "titulo": "La Yagüita: la cuadra que se ilumina sola desde 2005",
+    "resumen": "En la calle Primera de La Yagüita, en Los Jardines (Santo Domingo), vecinos y comerciantes decoran juntos la cuadra cada diciembre y comparten una cena comunitaria. Lo sostienen con su propio bolsillo, aunque ya no haya apoyo oficial.",
+    "desarrollo": "La costumbre empezó con materiales de un programa estatal de seguridad barrial, y en La Yagüita la mantienen desde 2005. Este año no hubo concursos ni ayuda institucional, así que la junta de vecinos, encabezada por Elías Acosta, la financió con aportes de familias y comercios: cada adorno cuesta entre 1.000 y 1.200 pesos y cada quien pone lo que puede. Decoraron unos 400 metros con luces y figuras, entre ellas un trineo construido por la comunidad, y el 20 de diciembre cenaron juntos en la calle. Con el premio de un concurso de hace unos años levantaron un centro tecnológico comunitario que hoy da cursos y talleres.",
+    "emerge": "Una fiesta que deja de depender del Estado y se vuelve obra común del barrio, con un centro de aprendizaje como herencia.",
+    "lugar": "Los Jardines, Santo Domingo, República Dominicana",
+    "fuente": "Diario Libre",
+    "url": "https://www.diariolibre.com/actualidad/ciudad/2026/12/29/la-navidad-une-a-vecinos-que-transforman-sus-calles-con-luces/3760487",
+    "fecha_pub": "2026-12-29",
+    "capturada": "2027-01-01",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
     "id": "cidaku-plumas-huaulu-seram",
     "titulo": "Huaulu: el rito de iniciación que ya no caza cacatúas",
     "resumen": "En el norte de la isla de Seram, Indonesia, el pueblo huaulu cambió su ceremonia de paso a la adultez. Los jóvenes siguen luciendo el tocado de plumas de cacatúa, pero ahora hecho con plumas caídas y no con aves cazadas.",
