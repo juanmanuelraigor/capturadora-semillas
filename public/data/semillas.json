@@ -1,5 +1,48 @@
 [
   {
+    "id": "coviunique-quebracho",
+    "titulo": "Coviunique: 40 familias levantan la primera cooperativa de Quebracho",
+    "resumen": "En Quebracho, Paysandú (Uruguay), 40 familias —la mayoría encabezadas por mujeres con hijos chicos— formaron Coviunique, la primera cooperativa de vivienda por ayuda mutua del pueblo. Ya escrituraron el terreno y en enero empiezan a construir sus casas con sus propias manos.",
+    "desarrollo": "Todo empezó en 2022 con una convocatoria del instituto técnico IAT-CTP a través del municipio: fueron unas 100 personas y, reunión tras reunión, quedaron 40 familias. En 2024 salieron sorteadas en su primer intento ante el Ministerio de Vivienda y el 22 de diciembre de 2026 escrituraron un predio céntrico, junto al liceo y la escuela. Harán 40 casas de dos a cuatro dormitorios en 28 meses. El préstamo cubre el 85% de la obra; lo demás, como la ropa de trabajo, sale de un fondo propio que juntan con rifas y eventos. En un pueblo acostumbrado a los planes de Mevir, el modelo cooperativo es toda una novedad.",
+    "emerge": "Un pueblo chico donde las madres dejan de esperar la casa y se juntan para construirla entre todas.",
+    "lugar": "Quebracho, Paysandú, Uruguay",
+    "fuente": "El Telégrafo",
+    "url": "https://www.eltelegrafo.com/2026/12/coviunique-primera-cooperativa-de-vivienda-de-quebracho-comenzara-su-obra-en-enero/",
+    "fecha_pub": "2026-12-30",
+    "capturada": "2027-01-02",
+    "brecha": "social",
+    "origen": "buscador"
+  },
+  {
+    "id": "bibi-fatima-semillas-teertha",
+    "titulo": "Bibi Fatima: las campesinas de Teertha que guardan 250 semillas",
+    "resumen": "En la aldea de Teertha, en Dharwad (Karnataka, India), un grupo de mujeres campesinas sostiene un banco comunitario de semillas nativas. Rescatan mijos y cultivos mixtos tradicionales y comparten las semillas con miles de agricultores de la zona.",
+    "desarrollo": "El grupo de autoayuda Bibi Fatima nació en 2018, cuando la agricultora Bibijaan Halemani, que heredó de su padre la costumbre de guardar semillas, se juntó con otras 14 mujeres. Hoy conservan más de 250 variedades criollas, entre ellas unas 70 de mijo africano, además de arroz, legumbres y oleaginosas. Promueven volver a los policultivos con mijo y tienen una pequeña planta solar para procesar granos. Su trabajo llega a más de 5.000 productores de 30 aldeas. En noviembre de 2026 recibieron un premio nacional a comunidades guardianas del genoma vegetal, y en 2025 el Premio Ecuatorial del PNUD.",
+    "emerge": "La soberanía de la semilla vuelve a manos de las mujeres que la cuidaron siempre, y desde ahí se regenera la tierra de toda una región.",
+    "lugar": "Teertha, Kundgol, distrito de Dharwad, Karnataka, India",
+    "fuente": "The Better India",
+    "url": "https://thebetterindia.com/conservation/nature/dharwad-women-farmers-indigenous-seed-conservation-award-12827412",
+    "idioma": "en",
+    "fecha_pub": "2026-11-23",
+    "capturada": "2027-01-02",
+    "brecha": "ecologica",
+    "origen": "buscador"
+  },
+  {
+    "id": "mural-juan-pablo-ii-punta-arenas",
+    "titulo": "Juan Pablo II: el barrio que pintó su propio origen",
+    "resumen": "En la población Juan Pablo II de Punta Arenas (Chile), una decena de vecinos pintó un mural colectivo que cuenta cómo nació el barrio. Lo armaron a partir de la memoria oral de quienes llegaron en los primeros años.",
+    "desarrollo": "El barrio se fundó en 1983 y este es su tercer mural colectivo. Surgió de charlas entre vecinos y lo pintaron unos diez, guiados por el muralista regional Jorge Canicura Montiel, con apoyo de los programas Quiero Mi Barrio y de identidad cultural de la región. Un vecino, Gabriel Ruíz Sotomayor, prestó el frente de su casa, en la esquina de Fray Camilo Henríquez y avenida Brasil. La obra muestra el camión amarillo que trasladaba casas en minga, el acarreo de agua y carbón de los comienzos y la paloma blanca de la bandera del barrio, que también lleva la camiseta de su club histórico. Se inauguró en diciembre de 2026.",
+    "emerge": "Un barrio que se mira en su propia historia compartida y la vuelve imagen para que la hereden los que vienen.",
+    "lugar": "Punta Arenas, Magallanes, Chile",
+    "fuente": "G5 Noticias",
+    "url": "https://g5noticias.cl/2026/12/14/barrio-juan-pablo-ii-inaugura-mural-colectivo-que-rescata-sus-origenes/",
+    "fecha_pub": "2026-12-14",
+    "capturada": "2027-01-02",
+    "brecha": "espiritual",
+    "origen": "buscador"
+  },
+  {
     "id": "van-panchayat-manar-champawat",
     "titulo": "Manar: las mujeres que le devolvieron el bosque a su aldea",
     "resumen": "En Manar, un pueblo de montaña de Uttarakhand, India, un consejo forestal comunitario impulsado por mujeres recuperó un bosque que estaba pelado. Lo cercan, lo replantan con especies nativas y lo limpian antes de cada temporada de incendios.",
